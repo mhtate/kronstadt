@@ -1,5 +1,0 @@
-/Users/mhtate/prj/kronstadt/build/CMakeFiles/kronstadt.dir
-/Users/mhtate/prj/kronstadt/build/CMakeFiles/edit_cache.dir
-/Users/mhtate/prj/kronstadt/build/CMakeFiles/rebuild_cache.dir
-/Users/mhtate/prj/kronstadt/build/CMakeFiles/kronstadt_autogen_timestamp_deps.dir
-/Users/mhtate/prj/kronstadt/build/CMakeFiles/kronstadt_autogen.dir
